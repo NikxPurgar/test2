@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sl">
+    <head>
+        <meta charset="UTF-8">
+            <title>MyVibe</title>
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="icon" type="image/png" href="Logo_slike/My_Vibe.png">
+            <link rel="stylesheet" href="prijava.css">
+    </head>
+    <body>
+        <div id="obrazec">
+            <form id="div_obrazec" onsubmit="posljiObrazec(event)">
+                <h1>Prijava</h1>
+                <div id="vnos">
+                    <div class="vnos">
+                        <input id="ime" class="vpis" type="text" placeholder="Uporabniško ime" required>
+                    </div>
+                    <div class="vnos">
+                        <input id="geslo" class="vpis" type="password" placeholder="Geslo" required>
+                    </div>
+                </div>
+                <div id="gumb_div">
+                    <button id="gumb" type="submit">Prijava</button>
+                </div>
+                <div id="nazaj">
+                    <p>Bi šli nazaj? </p>
+                    <a href="index.html" class="gumb_nazaj">Nazaj</a>
+                </div>
+                <div id="textElement"></div>
+            </form>
+        </div>
+        <script>
+            function posljiObrazec(e) {
+                 e.preventDefault();
+                let ime = document.querySelector("#ime").value;
+                let geslo = document.querySelector("#geslo").value;
+                let textelement = document.querySelector("#textElement");
+                if (ime === "zajeban88" && geslo === "123") {
+                    window.location.href = "doma.html";
+                } else {
+                    textelement.innerHTML = "Ime ali geslo je napačno!";
+                    
+                    textelement.classList.remove("shake");
+                    void textelement.offsetWidth;
+                    textelement.classList.add("shake");
+                }
+            }
+            document.addEventListener("keydown", function(event) {
+                if (event.key === "Enter") {
+                    document.getElementById("gumb").click();
+                }
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sl">
+    <head>
+        <meta charset="UTF-8">
+        <title>MyVibe</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="Logo_slike/My_Vibe.png">
+        <link rel="stylesheet" href="doma.css">
+    </head>
+    <body>
+        <header id="glava">
+               <ul id="glava_dropdown">
+                    <li id="nav_1">
+                        <img src="Logo_slike/My_Vibe.png" id="Logo" width="100px">
+                    </li>
+                    <li id="nav_2">
+                        <p>Jezik/Language:</p>
+                        <span>
+                            <a class="glava_gumb" id="izbrano_da">Slovenščina</a>
+                            <a href="doma_eng.html" class="glava_gumb" id="izbrano_ne">Angleščina</a>
+                        </span>
+                    </li>
+               </ul>
+        </header>
+        <main id="vsebina">
+            <div id="div_1">
+                <img src="ikone/slika1.png" id="slika_1">
+                <h1>Serije</h1>
+                <p>Glej svoje najljubše serije</p>
+            </div>
+            <div id="div_2">
+                <img src="ikone/slika2.png" id="slika_2">
+                <h1>Filmi</h1>
+                <p>Glej svoje najljubše filme</p>
+            </div>
+            <div id="div_3">
+                <img src="ikone/slika3.png" id="slika_3">
+                <h1>Glasbe</h1>
+                <p>Poslušaj svoje najljubše glasbe</p>
+            </div>
+        </main>
+        <footer id="noga">
+            <p>Avtor: <span class="copy" onclick="copy_ime()">Nik Purgar</span></p>
+            <p>Telefonska številka: <span class="copy" onclick="copy_st()">031 613 220</span></p>
+            <p>Gmail: <span class="copy" onclick="copy_mail()">myvibe2007@gmail.com</span></p>
+        </footer>
+    </body>
+    <script src="style.js"></script>
+</html>

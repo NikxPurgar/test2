@@ -1,0 +1,304 @@
+/*-------------------------------------------------------------------------------------------*/
+/*-----------------------------------------HEADER--------------------------------------------*/
+/*-------------------------------------------------------------------------------------------*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("slike/1761388162029.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+#glava{
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 10vh;
+    margin: 0 auto;
+    background: linear-gradient(90deg,#1a0000cc,#3d0000cc,#121212cc);
+    color: #f5f5f5;
+    font-weight: bolder;
+    border-bottom: 2px solid #000000;
+    backdrop-filter: blur(8px);
+}
+
+#glava_dropdown{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1800px;
+}
+
+#nav_1, #nav_2, #nav_3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#nav_2{
+    flex-direction: column;
+}
+
+#nav_2 span{
+    display: flex;
+    gap: 10px;    
+}
+
+#glava ul li a{
+    gap: 20px;
+    text-decoration: none;
+}
+
+#glava h1{
+  font-size: clamp(1.2rem, 4vw, 2.2rem);
+}
+
+#glava p, #glava a{
+  font-size: clamp(0.7rem, 1.8vw, 1rem);
+}
+
+.glava_gumb{
+    background-color: rgba(0,0,0,0.6);
+    padding: 10px;
+    border-radius: 15px;
+    transition: 0.4s ease-in-out;
+    color: #f5f5f5;
+    cursor: pointer;
+}
+
+.glava_gumb:hover{
+    box-shadow: 0 0 20px #f5f5f5;
+    color: #000000;
+    background-color: #f5f5f5;
+}
+
+#izbrano_da{
+    background-color: #f5f5f5;
+    color: #000000;
+    box-shadow: 0 0 20px #f5f5f5;
+}
+
+#izbrano_da:hover{
+    background-color: #000000;
+    color: #f5f5f5;
+    box-shadow: 0 0 20px #f5f5f5;
+}
+
+/*-------------------------------------------------------------------------------------------*/
+/*-----------------------------------------MAIN----------------------------------------------*/
+/*-------------------------------------------------------------------------------------------*/
+
+#vsebina{ 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 80vh;
+    color: #f5f5f5;
+}
+
+#vsebina div{
+    background-color: transparent;
+    width: 260px;
+    padding: 20px;
+    border-radius: 24px;
+    text-align: center;
+    color:#f5f5f5;
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,.08);
+    transition: 0.4s ease;
+}
+
+#vsebina div:hover{
+    box-shadow:0 0 50px #f5f5f5;
+    transform:translateY(-6px);
+}
+
+#vsebina div::before{
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(#ff4d4d, #ffd166, #f5f5f5, #ff4d4d);
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  opacity: 0;
+  transition: opacity .3s;
+}
+
+/* ob hover – border se “vrti” okoli */
+#vsebina div:hover::before{
+  opacity: 1;
+  animation: borderSpin 2.5s linear infinite;
+}
+
+@keyframes borderSpin{
+  to { transform: rotate(1turn); }
+}
+
+#slika_1, #slika2, #slika3{
+    width: 80%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*-------------------------------------------------------------------------------------------*/
+/*-----------------------------------------FOOTER--------------------------------------------*/
+/*-------------------------------------------------------------------------------------------*/
+
+#noga{
+    position: static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 10vh;
+    width: 100%;
+    text-align: center;
+    font-size:clamp(0.9rem,2vw,1.2rem);
+    color: #f5f5f5;
+    border-top: 2px solid #000000;
+    background: linear-gradient(135deg, #1a0000, #3d0000, #121212);
+}
+
+.copy{
+    cursor: pointer;
+    transition: 0.4s ease-in-out;
+}
+
+.copy:hover{
+    text-shadow: 0 0 30px #f5f5f5;
+}
+
+/*-------------------------------------------------------------------------------------------*/
+/*-----------------------------------------TELEFON-MERE--------------------------------------*/
+/*-------------------------------------------------------------------------------------------*/
+
+@media (max-width: 600px){
+  #glava{
+    height: 7vh;
+    padding: 4px;
+  }
+
+  #Logo{
+    width: 55px;
+  }
+
+  #glava p,
+  #glava a,
+  .glava_gumb{
+    font-size: 0.65rem !important;
+    padding: 4px 6px;
+  }
+}
+
+@media (max-width: 600px){
+  #glava_vsebine{
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 10px;
+  }
+
+  #slogan{
+    width: 90%;
+    max-width: 400px;
+  }
+
+  #Tabela{
+    width: 90%;
+    padding: 16px;
+  }
+
+  #dobrodošli{ font-size: 1.1rem; }
+  #list li{ font-size: 0.8rem; }
+}
+
+@media (max-width: 600px){
+
+  #art_header{
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+    gap: 6px;
+    font-size: 0.85rem;
+  }
+
+  #art_header h2{
+    font-size: 1.1rem;
+  }
+
+  .trailer{
+    width: 95%;
+  }
+}
+
+/*-------------------------------------------------------------------------------------------*/
+/*-----------------------------------------SCROOL-WHEEL--------------------------------------*/
+/*-------------------------------------------------------------------------------------------*/
+
+html{
+  scrollbar-width: thin;
+  scrollbar-color: #f5f5f5 #470303;
+}
